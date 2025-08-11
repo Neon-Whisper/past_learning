@@ -1,0 +1,14 @@
+<vertices> 5
+A
+B
+C
+D
+E
+<edges> 7
+A B 10
+A C 10
+A E 30
+B D 50
+D C 15
+D E 60
+E C 60

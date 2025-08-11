@@ -1,0 +1,5 @@
+﻿  源.cpp
+D:\文档\Visual Studio 2022\(库)\fic-umbrella-test-2024\项目\重排九宫格\重排九宫格\算法.h(64,9): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“源.cpp”)
+  
+  重排九宫格.vcxproj -> D:\文档\Visual Studio 2022\(库)\fic-umbrella-test-2024\项目\重排九宫格\x64\Debug\重排九宫格.exe

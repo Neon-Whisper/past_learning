@@ -1,0 +1,5 @@
+﻿  源.c
+D:\文档\(库)\vs2019\fictional-umbrella-test_1\(openjudge刷题)\1.4编程基础之逻辑表达式与条件分支-2\1.4编程基础之逻辑表达式与条件分支-2\源.c(200,48): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+D:\文档\(库)\vs2019\fictional-umbrella-test_1\(openjudge刷题)\1.4编程基础之逻辑表达式与条件分支-2\1.4编程基础之逻辑表达式与条件分支-2\源.c(201,48): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+D:\文档\(库)\vs2019\fictional-umbrella-test_1\(openjudge刷题)\1.4编程基础之逻辑表达式与条件分支-2\1.4编程基础之逻辑表达式与条件分支-2\源.c(212,48): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+  1.4编程基础之逻辑表达式与条件分支-2.vcxproj -> D:\文档\(库)\vs2019\fictional-umbrella-test_1\(openjudge刷题)\1.4编程基础之逻辑表达式与条件分支-2\Debug\1.4编程基础之逻辑表达式与条件分支-2.exe

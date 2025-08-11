@@ -1,0 +1,25 @@
+<vertices> 11
+H
+I
+J
+K
+A
+B
+C
+D
+E
+F
+G
+<edges> 12
+A B 1
+A G 1
+A H 1
+B C 1
+C F 1
+C D 1
+D E 1
+F E 1
+G C 1
+H I 1
+I F 1
+J K 1

@@ -1,0 +1,5 @@
+﻿  test1.c
+A:\文档\(库)\vs2019\text-8-3\text-8-3\test1.c(2,10): warning C4067: 预处理器指令后有意外标记 - 应输入换行符
+A:\文档\(库)\vs2019\text-8-3\text-8-3\test1.c(31,9): warning C4477: “printf”: 格式字符串“%d”需要类型“int”的参数，但可变参数 1 拥有了类型“size_t”
+A:\文档\(库)\vs2019\text-8-3\text-8-3\test1.c(31,9): message : 请考虑在格式字符串中使用“%zd”
+  text-8-3.vcxproj -> A:\文档\(库)\vs2019\text-8-3\x64\Debug\text-8-3.exe

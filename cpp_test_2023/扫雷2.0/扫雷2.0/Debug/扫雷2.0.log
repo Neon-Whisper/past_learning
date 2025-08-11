@@ -1,0 +1,5 @@
+﻿  game.c
+D:\桌面\game.c(101,1): warning C4029: 声明的形参表不同于定义
+  test.c
+  正在生成代码...
+  扫雷2.0.vcxproj -> D:\文档\(库)\vs2019\fictional-umbrella-test_1\扫雷2.0\Debug\扫雷2.0.exe

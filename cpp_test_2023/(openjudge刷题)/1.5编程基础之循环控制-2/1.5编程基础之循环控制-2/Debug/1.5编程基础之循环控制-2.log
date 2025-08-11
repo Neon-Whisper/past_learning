@@ -1,0 +1,4 @@
+﻿  源.c
+D:\文档\(库)\vs2019\fictional-umbrella-test_1\(openjudge刷题)\1.5编程基础之循环控制-2\1.5编程基础之循环控制-2\源.c(22,5): error C2084: 函数“int main()”已有主体
+D:\文档\(库)\vs2019\fictional-umbrella-test_1\(openjudge刷题)\1.5编程基础之循环控制-2\1.5编程基础之循环控制-2\源.c(5): message : 参见“main”的前一个定义
+D:\文档\(库)\vs2019\fictional-umbrella-test_1\(openjudge刷题)\1.5编程基础之循环控制-2\1.5编程基础之循环控制-2\源.c(178,34): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据

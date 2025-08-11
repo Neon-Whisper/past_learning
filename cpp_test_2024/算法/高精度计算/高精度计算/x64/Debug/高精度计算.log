@@ -1,0 +1,5 @@
+﻿  源.cpp
+D:\文档\(库)\vs2019\fic-umbrella-test-2024\算法\高精度计算\高精度计算\源.cpp(68,13): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+D:\文档\(库)\vs2019\fic-umbrella-test-2024\算法\高精度计算\高精度计算\源.cpp(125,13): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+D:\文档\(库)\vs2019\fic-umbrella-test-2024\算法\高精度计算\高精度计算\源.cpp(152,13): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  高精度计算.vcxproj -> D:\文档\(库)\vs2019\fic-umbrella-test-2024\算法\高精度计算\x64\Debug\高精度计算.exe

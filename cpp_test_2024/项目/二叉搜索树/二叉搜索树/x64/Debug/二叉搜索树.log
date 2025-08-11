@@ -1,0 +1,4 @@
+﻿  源2.cpp
+  LINK : 没有找到 D:\文档\Visual Studio 2022\(库)\fic-umbrella-test-2024\项目\二叉搜索树\x64\Debug\二叉搜索树.exe 或上一个增量链接没有生成它；正在执行完全链接
+源2.obj : error LNK2005: "void __cdecl gotoxy(int,int)" (?gotoxy@@YAXHH@Z) 已经在 源.obj 中定义
+D:\文档\Visual Studio 2022\(库)\fic-umbrella-test-2024\项目\二叉搜索树\x64\Debug\二叉搜索树.exe : fatal error LNK1169: 找到一个或多个多重定义的符号

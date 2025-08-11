@@ -1,0 +1,5 @@
+﻿  test.cpp
+D:\文档\(库)\vs2019\fic-umbrella-test-2024\项目\队列\队列\链队列.h(35,17): warning C4267: “return”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“test.cpp”)
+  
+  队列.vcxproj -> D:\文档\(库)\vs2019\fic-umbrella-test-2024\项目\队列\x64\Debug\队列.exe

@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u6587\u6863\\(\u5E93)\\vs2019\\fic-umbrella-test-2024\\\u7B97\u6CD5\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2CEF4985-FB5C-4BA3-ABFE-E7C450781A37}|\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97.vcxproj|D:\\\u6587\u6863\\(\u5E93)\\vs2019\\fic-umbrella-test-2024\\\u7B97\u6CD5\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u6E90.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2CEF4985-FB5C-4BA3-ABFE-E7C450781A37}|\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97.vcxproj|solutionrelative:\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u6E90.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CEF4985-FB5C-4BA3-ABFE-E7C450781A37}|\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97.vcxproj|D:\\\u6587\u6863\\(\u5E93)\\vs2019\\fic-umbrella-test-2024\\\u7B97\u6CD5\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u51CF\u6CD5.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2CEF4985-FB5C-4BA3-ABFE-E7C450781A37}|\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97.vcxproj|solutionrelative:\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u51CF\u6CD5.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CEF4985-FB5C-4BA3-ABFE-E7C450781A37}|\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97.vcxproj|D:\\\u6587\u6863\\(\u5E93)\\vs2019\\fic-umbrella-test-2024\\\u7B97\u6CD5\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u9664\u4F4E\u7CBE\u5EA6.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2CEF4985-FB5C-4BA3-ABFE-E7C450781A37}|\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97.vcxproj|solutionrelative:\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u9664\u4F4E\u7CBE\u5EA6.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CEF4985-FB5C-4BA3-ABFE-E7C450781A37}|\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97.vcxproj|D:\\\u6587\u6863\\(\u5E93)\\vs2019\\fic-umbrella-test-2024\\\u7B97\u6CD5\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u52A0\u6CD5.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2CEF4985-FB5C-4BA3-ABFE-E7C450781A37}|\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97.vcxproj|solutionrelative:\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u52A0\u6CD5.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CEF4985-FB5C-4BA3-ABFE-E7C450781A37}|\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97.vcxproj|D:\\\u6587\u6863\\(\u5E93)\\vs2019\\fic-umbrella-test-2024\\\u7B97\u6CD5\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u4E58\u4F4E\u7CBE\u5EA6.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2CEF4985-FB5C-4BA3-ABFE-E7C450781A37}|\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97.vcxproj|solutionrelative:\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u4E58\u4F4E\u7CBE\u5EA6.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "\u9AD8\u7CBE\u5EA6\u51CF\u6CD5.h",
+              "DocumentMoniker": "D:\\\u6587\u6863\\(\u5E93)\\vs2019\\fic-umbrella-test-2024\\\u7B97\u6CD5\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u51CF\u6CD5.h",
+              "RelativeDocumentMoniker": "\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u51CF\u6CD5.h",
+              "ToolTip": "D:\\\u6587\u6863\\(\u5E93)\\vs2019\\fic-umbrella-test-2024\\\u7B97\u6CD5\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u51CF\u6CD5.h",
+              "RelativeToolTip": "\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u51CF\u6CD5.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-09-25T10:08:17.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "\u9AD8\u7CBE\u5EA6\u9664\u4F4E\u7CBE\u5EA6.h",
+              "DocumentMoniker": "D:\\\u6587\u6863\\(\u5E93)\\vs2019\\fic-umbrella-test-2024\\\u7B97\u6CD5\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u9664\u4F4E\u7CBE\u5EA6.h",
+              "RelativeDocumentMoniker": "\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u9664\u4F4E\u7CBE\u5EA6.h",
+              "ToolTip": "D:\\\u6587\u6863\\(\u5E93)\\vs2019\\fic-umbrella-test-2024\\\u7B97\u6CD5\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u9664\u4F4E\u7CBE\u5EA6.h",
+              "RelativeToolTip": "\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u9664\u4F4E\u7CBE\u5EA6.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-09-25T10:10:24.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "\u9AD8\u7CBE\u5EA6\u4E58\u4F4E\u7CBE\u5EA6.h",
+              "DocumentMoniker": "D:\\\u6587\u6863\\(\u5E93)\\vs2019\\fic-umbrella-test-2024\\\u7B97\u6CD5\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u4E58\u4F4E\u7CBE\u5EA6.h",
+              "RelativeDocumentMoniker": "\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u4E58\u4F4E\u7CBE\u5EA6.h",
+              "ToolTip": "D:\\\u6587\u6863\\(\u5E93)\\vs2019\\fic-umbrella-test-2024\\\u7B97\u6CD5\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u4E58\u4F4E\u7CBE\u5EA6.h",
+              "RelativeToolTip": "\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u4E58\u4F4E\u7CBE\u5EA6.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-09-25T10:08:57.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "\u9AD8\u7CBE\u5EA6\u52A0\u6CD5.h",
+              "DocumentMoniker": "D:\\\u6587\u6863\\(\u5E93)\\vs2019\\fic-umbrella-test-2024\\\u7B97\u6CD5\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u52A0\u6CD5.h",
+              "RelativeDocumentMoniker": "\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u52A0\u6CD5.h",
+              "ToolTip": "D:\\\u6587\u6863\\(\u5E93)\\vs2019\\fic-umbrella-test-2024\\\u7B97\u6CD5\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u52A0\u6CD5.h",
+              "RelativeToolTip": "\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u52A0\u6CD5.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-09-25T09:03:39.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u6E90.cpp",
+              "DocumentMoniker": "D:\\\u6587\u6863\\(\u5E93)\\vs2019\\fic-umbrella-test-2024\\\u7B97\u6CD5\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u6E90.cpp",
+              "RelativeDocumentMoniker": "\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u6E90.cpp",
+              "ToolTip": "D:\\\u6587\u6863\\(\u5E93)\\vs2019\\fic-umbrella-test-2024\\\u7B97\u6CD5\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u6E90.cpp",
+              "RelativeToolTip": "\u9AD8\u7CBE\u5EA6\u8BA1\u7B97\\\u6E90.cpp",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAAAJcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-09-25T09:03:35.294Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

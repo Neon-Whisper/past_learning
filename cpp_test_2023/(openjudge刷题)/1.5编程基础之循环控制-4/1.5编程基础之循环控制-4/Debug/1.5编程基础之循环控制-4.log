@@ -1,0 +1,3 @@
+﻿  源.c
+D:\文档\(库)\vs2019\fictional-umbrella-test_1\(openjudge刷题)\1.5编程基础之循环控制-4\1.5编程基础之循环控制-4\源.c(78,4): error C2106: “-=”: 左操作数必须为左值
+D:\文档\(库)\vs2019\fictional-umbrella-test_1\(openjudge刷题)\1.5编程基础之循环控制-4\1.5编程基础之循环控制-4\源.c(78,4): error C2143: 语法错误: 缺少“;”(在“}”的前面)

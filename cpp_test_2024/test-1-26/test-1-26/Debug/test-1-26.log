@@ -1,0 +1,4 @@
+﻿  源.c
+D:\文档\(库)\vs2019\fic-umbrella-test-2024\test-1-26\test-1-26\源.c(44,12): warning C4553: “==”: 未使用表达式结果；是否打算使用“=”?
+D:\文档\(库)\vs2019\fic-umbrella-test-2024\test-1-26\test-1-26\源.c(48,12): warning C4553: “==”: 未使用表达式结果；是否打算使用“=”?
+  test-1-26.vcxproj -> D:\文档\(库)\vs2019\fic-umbrella-test-2024\test-1-26\Debug\test-1-26.exe

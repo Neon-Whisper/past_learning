@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u6587\u6863\\Visual Studio 2022\\(\u5E93)\\fic-umbrella-test-2024\\\u7B97\u6CD5\\\u6C49\u8BFA\u5854\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{272789AA-5946-4740-B23D-8A638F6E805A}|\u6C49\u8BFA\u5854\\\u6C49\u8BFA\u5854.vcxproj|D:\\\u6587\u6863\\Visual Studio 2022\\(\u5E93)\\fic-umbrella-test-2024\\\u7B97\u6CD5\\\u6C49\u8BFA\u5854\\\u6C49\u8BFA\u5854\\\u6E90.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{272789AA-5946-4740-B23D-8A638F6E805A}|\u6C49\u8BFA\u5854\\\u6C49\u8BFA\u5854.vcxproj|solutionrelative:\u6C49\u8BFA\u5854\\\u6E90.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u6E90.cpp",
+              "DocumentMoniker": "D:\\\u6587\u6863\\Visual Studio 2022\\(\u5E93)\\fic-umbrella-test-2024\\\u7B97\u6CD5\\\u6C49\u8BFA\u5854\\\u6C49\u8BFA\u5854\\\u6E90.cpp",
+              "RelativeDocumentMoniker": "\u6C49\u8BFA\u5854\\\u6E90.cpp",
+              "ToolTip": "D:\\\u6587\u6863\\Visual Studio 2022\\(\u5E93)\\fic-umbrella-test-2024\\\u7B97\u6CD5\\\u6C49\u8BFA\u5854\\\u6C49\u8BFA\u5854\\\u6E90.cpp",
+              "RelativeToolTip": "\u6C49\u8BFA\u5854\\\u6E90.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-01T00:20:46.572Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

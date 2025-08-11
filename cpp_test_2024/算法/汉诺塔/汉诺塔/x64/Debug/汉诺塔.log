@@ -1,0 +1,5 @@
+﻿  源.cpp
+D:\文档\Visual Studio 2022\(库)\fic-umbrella-test-2024\算法\汉诺塔\汉诺塔\源.cpp(26,10): warning C4101: “B”: 未引用的局部变量
+D:\文档\Visual Studio 2022\(库)\fic-umbrella-test-2024\算法\汉诺塔\汉诺塔\源.cpp(26,7): warning C4101: “A”: 未引用的局部变量
+D:\文档\Visual Studio 2022\(库)\fic-umbrella-test-2024\算法\汉诺塔\汉诺塔\源.cpp(26,13): warning C4101: “C”: 未引用的局部变量
+  汉诺塔.vcxproj -> D:\文档\Visual Studio 2022\(库)\fic-umbrella-test-2024\算法\汉诺塔\x64\Debug\汉诺塔.exe

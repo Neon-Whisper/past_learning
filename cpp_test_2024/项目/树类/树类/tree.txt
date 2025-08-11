@@ -1,0 +1,17 @@
+<node> 13
+<root> A
+<others> 
+B C D E F G H I J K L M
+<child> 12
+A B
+A C
+A D
+B F
+B E
+C G
+D H
+D I 
+D J
+G K
+G L
+J M

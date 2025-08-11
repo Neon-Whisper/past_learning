@@ -1,0 +1,3 @@
+﻿  test1.c
+A:\文档\(库)\vs2019\text-8-3\text-8-3\test1.c(2,10): warning C4067: 预处理器指令后有意外标记 - 应输入换行符
+  text-8-3.vcxproj -> A:\文档\(库)\vs2019\text-8-3\Debug\text-8-3.exe
